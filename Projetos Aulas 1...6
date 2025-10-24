@@ -1,0 +1,177 @@
+# Aula 8 – Introdução a Python
+
+# 
+# 1. Exemplo simples de texto
+print("I Competição de Programação da Start")
+
+# 
+# 2. Exemplo com repetições de texto
+print("II Competição de Programação da Start")
+
+# 
+# 3. Mesmo texto em outro exemplo
+print("II Competição de Programação da Start")
+
+# 
+# 4. Cálculo simples
+x = 5
+y = 7
+z = x + y
+print("A soma de x e y é:", z)
+
+# ============================================
+# 5. Outro exemplo com operação e exibição
+pontos_rod1 = 10
+pontos_rod2 = 8
+pontos_rod3 = 6
+pontos_totais = pontos_rod1 + pontos_rod2 + pontos_rod3
+print("Os pontos totais do Rodrigo são:", pontos_totais)
+
+# ============================================
+# 6. Função para calcular pontos
+def calcular_pontos(r1, r2, r3):
+    total = r1 + r2 + r3
+    return total
+
+print("Os pontos totais do Rodrigo são:", calcular_pontos(10, 8, 6))
+
+# ============================================
+# 7. Função para verificar se número é par
+def eh_par(n):
+    if n % 2 == 0:
+        return True
+    else:
+        return False
+
+print(eh_par(8))  # True
+print(eh_par(7))  # False
+
+# ============================================
+# 8. Verificando múltiplos
+def multiplo_de_tres_ou_cinco(n):
+    if n % 3 == 0 or n % 5 == 0:
+        return True
+    else:
+        return False
+
+print(multiplo_de_tres_ou_cinco(9))   # True
+print(multiplo_de_tres_ou_cinco(10))  # True
+print(multiplo_de_tres_ou_cinco(7))   # False
+
+# ============================================
+# 9. Verificando se número é positivo
+def eh_positivo(n):
+    if n > 0:
+        return True
+    else:
+        return False
+
+print(eh_positivo(5))   # True
+print(eh_positivo(-2))  # False
+
+# ============================================
+# 10. Distribuição de figurinhas (substituição de input)
+def distribuir_figurinhas(total_figurinhas, numero_amigos):
+    """Calcula quantas figurinhas João recebeu.
+    Considera que além dos `numero_amigos` também há João e o próprio dono (por isso +2).
+    Retorna a quantidade de figurinhas de João.
+    """
+    figurinhas_amigos = total_figurinhas // (numero_amigos + 2)
+    figurinhas_joao = 2 * figurinhas_amigos
+    return figurinhas_joao
+
+# Exemplo de uso
+ex1 = distribuir_figurinhas(100, 3)
+print(f"Exemplo: João recebeu {ex1} figurinhas (para total=100, amigos=3)")
+
+# ============================================
+# 11. Condicional simples
+idade = 18
+if idade >= 18:
+    print("Maior de idade")
+else:
+    print("Menor de idade")
+
+# ============================================
+# 12. Função com condicional
+def pode_dirigir(idade):
+    if idade >= 18:
+        return "Pode dirigir"
+    else:
+        return "Não pode dirigir"
+
+print(pode_dirigir(17))
+print(pode_dirigir(21))
+
+# ============================================
+# 13. Verificando quantidade de alunos e monitores
+def pode_ir(numero_alunos, numero_monitores):
+    resposta_positiva = "Pode ir"
+    resposta_negativa = "Não pode ir"
+    if numero_alunos + numero_monitores <= 50:
+        return resposta_positiva
+    else:
+        return resposta_negativa
+
+# Exemplo de uso
+print(pode_ir(30, 15))  # Pode ir
+print(pode_ir(40, 12))  # Não pode ir
+
+# ============================================
+# 14. Estrutura de repetição
+for i in range(5):
+    print("Número:", i)
+
+# ============================================
+# 15. Soma de lista
+lista = [10, 20, 30, 40]
+soma = sum(lista)
+print("Soma da lista:", soma)
+
+# ============================================
+# 16. Estrutura condicional aninhada
+nota = 85
+if nota >= 90:
+    print("A")
+elif nota >= 80:
+    print("B")
+elif nota >= 70:
+    print("C")
+else:
+    print("D")
+
+# ============================================
+# 17. Identificar porta (substituição de input)
+def identificar_porta(p, r):
+    # p = posição da porta (0 ou 1), r = posição da roupa (0 ou 1)
+    if p==0 and r==0:
+        return "C"
+    elif p==0 and r==1:
+        return "D"
+    elif p==1 and r==0:
+        return "B"
+    elif p==1 and r==1:
+        return "A"
+    else:
+        return "Entrada inválida"
+
+# Exemplos
+print(identificar_porta(1,0))  # B
+print(identificar_porta(0,1))  # D
+
+# ============================================
+# 18. Tuplas
+tupla = (10, 20, 30)
+print(tupla[1])
+
+# ============================================
+# 19. Dicionário
+aluno = {"nome": "João", "idade": 17, "nota": 9.5}
+print(aluno["nome"], aluno["nota"])
+
+# ============================================
+# 20. Operações com listas
+idades = [15, 18, 21, 17, 19]
+maior = max(idades)
+menor = min(idades)
+print(maior, menor)
